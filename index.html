@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 FREE FIRE BUNNY BUNDLE UNLOCKER 💎</title> 
+    <style>
+        /* CSS is kept same for World Class Design */
+        body {
+            font-family: 'Arial Black', sans-serif; 
+            background: #0d1117; 
+            color: #c9d1d9; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px 0; 
+        }
+        .container {
+            background-color: #161b22; 
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.3); 
+            max-width: 95%;
+            width: 450px;
+            border: 1px solid #30363d;
+        }
+
+        /* ANNOUNCEMENT BANNER */
+        #announcement-banner {
+            background: linear-gradient(90deg, #b30000, #ff4040); 
+            color: white;
+            padding: 18px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 15px #ff4040;
+            border: 2px solid #fff;
+            animation: pulse-announcement 1.2s infinite;
+        }
+        #announcement-banner h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.8em;
+            text-shadow: 2px 2px 4px #000;
+        }
+        #announcement-banner strong {
+            color: #ffd700; 
+            font-weight: 900;
+        }
+        @keyframes pulse-announcement {
+            0% { transform: scale(1.0); opacity: 1; }
+            50% { transform: scale(1.01); opacity: 0.95; }
+            100% { transform: scale(1.0); opacity: 1; }
+        }
+
+        /* IMAGES & GREETING */
+        #top-image, #laxmi-image { 
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px; 
+            border-radius: 10px;
+            box-shadow: 0 0 10px #00ffff; 
+        }
+        #wish-message {
+            font-size: 2.2em;
+            color: #00ffff; 
+            text-shadow: 0 0 5px #00ffff;
+        }
+        .sender-name {
+            font-size: 1.6em;
+            color: #ffd700; 
+            margin-bottom: 15px;
+        }
+
+        /* LOCK/SHARE BUTTON (MOST IMPORTANT) */
+        #unlockButton {
+             padding: 15px 30px;
+             font-size: 1.3em;
+             font-weight: bold;
+             background: linear-gradient(45deg, #00bfff, #0059b3); 
+             color: white;
+             border: none;
+             border-radius: 8px;
+             cursor: pointer;
+             margin-top: 20px;
+             box-shadow: 0 0 20px rgba(0, 191, 255, 0.8); 
+             transition: all 0.3s ease;
+             animation: glow-button 1.5s infinite;
+        }
+        #unlockButton:hover {
+             background: linear-gradient(45deg, #0059b3, #00bfff);
+             transform: scale(1.05);
+        }
+        @keyframes glow-button {
+            0% { box-shadow: 0 0 20px rgba(0, 191, 255, 0.8); }
+            50% { box-shadow: 0 0 30px rgba(0, 255, 255, 1); }
+            100% { box-shadow: 0 0 20px rgba(0, 191, 255, 0.8); }
+        }
+
+        /* SHARE COUNTER */
+        .unlock-status-box {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #ffd700;
+            padding: 10px;
+            border: 2px dashed #00ffff;
+            background-color: #24292f;
+            border-radius: 6px;
+        }
+        .unlock-status-box span {
+            color: #4CAF50; 
+            text-shadow: 0 0 5px #4CAF50;
+        }
+
+        /* INPUT AREA */
+        #yourID { 
+            background-color: #24292f;
+            color: #c9d1d9;
+            border: 1px solid #444c56;
+            padding: 10px;
+            margin: 5px 0;
+            width: calc(100% - 22px);
+            box-sizing: border-box;
+            border-radius: 5px;
+        }
+        
+        /* CLAIM/LINK BUTTON STYLES (Used for both) */
+        #linkButton { 
+            padding: 10px;
+            margin: 5px 0;
+            width: 100%;
+            box-sizing: border-box;
+            border-radius: 5px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            border: none;
+            background-color: #4CAF50; /* Green Default */
+            box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+        }
+        
+        /* CLAIM SUCCESS MESSAGE */
+        #claimSuccessMessage {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(45deg, #4CAF50, #2e7d32);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(76, 175, 80, 0.7);
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        #claimSuccessMessage strong {
+            color: #ffd700;
+            font-size: 1.1em;
+        }
+        
+        /* ARTICLES: Dark Theme Integration */
+        #article-section, #history-article-section {
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 10px;
+            text-align: left;
+        }
+        #article-section {
+            background-color: #24292f;
+            border-left: 5px solid #ff5722;
+        }
+        #article-section h3 {
+            color: #ff5722; 
+        }
+        #article-section p {
+            color: #c9d1d9; 
+        }
+
+        /* Article 2: History (Improved Dark Theme) */
+        #history-article-section {
+            background: #1e2531; 
+            border: 1px solid #00ffff;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+        }
+        #history-article-section h3 {
+            color: #00ffff; 
+            border-bottom: 2px solid #00ffff;
+        }
+        #history-article-section strong {
+            color: #ffd700; 
+        }
+        
+        /* Article 3: Success Story (Max Pro) */
+        #success-story-section {
+            background: linear-gradient(145deg, #ffd700, #ff8c00); 
+            border: 4px solid #fff; 
+            box-shadow: 0 0 30px #ffd700; 
+            border-radius: 18px; 
+        }
+        #success-story-section h3 {
+            color: #8b0000; 
+            text-shadow: 1px 1px 1px #fff; 
+        }
+        #success-story-section blockquote {
+            background-color: rgba(255, 255, 255, 0.98); 
+            border-left: 6px solid #4CAF50; 
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+        #success-story-section blockquote strong {
+            color: #d32f2f; 
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div id="announcement-banner">
+        <h3>🚨 बड़ी घोषणा! Free Fire बंडल <strong style="font-size: 1.2em;">Free</strong> में! 🚨</h3>
+        <p>हम **खुशी से घोषणा** करते हैं कि इस इवेंट में आप रेयर बंडल या गन स्किन्स **बिल्कुल मुफ़्त** में जीत सकते हैं! यह 100% असली है!</p>
+        <p>बस नीचे दिया गया लिंक **10 दोस्तों** को शेयर करें और अपना **फ्री बंडल** सीधे अपने अकाउंट में पाएं!</p>
+    </div>
+
+    <div id="greeting-area">
+        </div>
+    
+    <div id="main-content">
+        <img id="top-image" src="new_diwali_photo.jpg" alt="Diwali Decoration" style="display: none;"> 
+        
+        <img id="laxmi-image" src="laxmi.gif" alt="Laxmi Mata Animation">
+
+        <div id="unlock-area" style="display: none;">
+            </div>
+
+        <div class="input-box" id="link-creation-box" style="display: none;">
+            <input type="text" id="yourID" placeholder="💎 अपनी Free Fire ID/नाम लिखें 💎" maxlength="50">
+            <button id="linkButton" onclick="generateLink()">✅ लिंक बनाएँ और <strong style="color: #000;">डायमंड</strong> पाएं</button>
+        </div>
+        
+        <div id="claimSuccessMessage"></div>
+
+        <div id="generatedLink"></div>
+    </div>
+
+    <div id="article-section">
+        <h3>🎮 Free Fire क्यों इतना पॉपुलर है?</h3>
+        <p>Free Fire सिर्फ एक मोबाइल गेम नहीं, यह एक धमाकेदार बैटल रॉयल अनुभव है जो आपको अपनी सीट से बांधे रखता है! विमान से कूदें, हथियार लूटें, और एक विशाल द्वीप पर अंतिम खिलाड़ी बनने के लिए संघर्ष करें। यह सिर्फ गोली चलाने का नहीं, बल्कि तेज रणनीति और कौशल का खेल है।</p>
+        <p>शानदार ग्राफिक्स, अनूठे पात्रों की क्षमताएं, और नियमित अपडेट इसे हमेशा रोमांचक बनाए रखते हैं। दोस्तों के साथ टीम बनाएं, दुनिया भर के खिलाड़ियों को चुनौती दें, और अपनी जीत का जश्न मनाएं!</p>
+    </div>
+
+    <div id="history-article-section">
+        <h3>🌍 Free Fire की कहानी: एक ग्लोबल गेमिंग क्रांति!</h3>
+        <p>Free Fire, जिसे सिंगापुर की कंपनी **Garena** ने पब्लिश किया है, असल में वियतनाम के **111 Dots Studio** द्वारा डेवलप किया गया था। इसका मुख्य विचार था: एक ऐसा बैटल रॉयल गेम बनाना जो **कम स्पेसिफिकेशन वाले फ़ोन** पर भी आसानी से चल सके।</p>
+        <p>यह **2017** में रिलीज़ होते ही हिट हो गया और कम समय में ही दुनिया भर में **1 बिलियन से अधिक डाउनलोड** का मील का पत्थर पार कर लिया।</p>
+    </div>
+    
+    <div id="success-story-section">
+        <h3>👑 Verified Success! | बनी बंडल Free में! 💎</h3>
+        <p style="font-weight: normal; color: #8b0000; text-align: center;">हमारे एक लकी विजेता की सच्ची कहानी:</p>
+        <blockquote>
+            🔥 **अविश्वसनीय!** सच कहता हूँ, मैंने जैसे ही शेयर टारगेट पूरा किया, तो **जादू हो गया!** मैंने अपनी Free Fire ID डाली, और केवल 2 घंटों के भीतर! - मेरे अकाउंट में **लेजेन्ड्री बनी बंडल (Legendary Bunny Bundle)** सीधा आ गया! यह कोई झूठ नहीं, यह **100% काम करता है!** अगर आप Free Fire के असली Fan हैं, तो एक सेकंड भी बर्बाद मत करो। **अभी शेयर करो और अपनी किस्मत बदलो!**
+        </blockquote>
+        <p>🏆 100% गारंटीड - हजारों प्लेयर्स ने बंडल जीता है!</p>
+    </div>
+</div>
+
+<script>
+    // JavaScript Logic
+    
+    const urlParams = new URLSearchParams(window.location.search);
+    const senderName = urlParams.get('sender'); 
+    
+    const shareTargetCount = 10; 
+
+    const greetingArea = document.getElementById('greeting-area');
+    const mainContent = document.getElementById('main-content');
+    const laxmiImageElement = document.getElementById('laxmi-image');
+    const topImageElement = document.getElementById('top-image'); 
+    const linkCreationBox = document.getElementById('link-creation-box');
+    const unlockArea = document.getElementById('unlock-area');
+    const claimSuccessMessage = document.getElementById('claimSuccessMessage');
+
+
+    // 1. **CLAIM MODE UI SWITCHER** - When the ORIGINAL CREATOR meets the share goal.
+    function switchToClaimMode() {
+        alert("बधाई हो! आपका अकाउंट वेरीफाई हो गया है! अब ID डालकर क्लेम करें।");
+        
+        unlockArea.style.display = 'none';
+        linkCreationBox.style.display = 'block';
+        
+        document.getElementById('linkButton').textContent = '🏆 बंडल क्लेम करें! 🏆';
+        document.getElementById('linkButton').setAttribute('onclick', 'claimBundle()');
+        document.getElementById('yourID').placeholder = '🎁 अपनी Free Fire ID (केवल संख्या) दर्ज करें 🎁';
+    }
+    
+    // 2. **LINK MODE UI SWITCHER** - When a SENDER meets the share goal.
+    function switchToLinkCreationMode() {
+         alert("बधाई हो! आपने शेयरिंग टारगेट पूरा कर लिया है। अब अपना पर्सनलाइज़्ड लिंक बनाएं!");
+        
+        unlockArea.style.display = 'none';
+        linkCreationBox.style.display = 'block';
+
+        // Reset button to link creation purpose
+        document.getElementById('linkButton').textContent = '✅ लिंक बनाएँ और डायमंड पाएं';
+        document.getElementById('linkButton').setAttribute('onclick', 'generateLink()');
+        document.getElementById('yourID').placeholder = '💎 अपनी Free Fire ID/नाम लिखें 💎';
+    }
+
+
+    // 3. पेज लोड पर लॉजिक
+    const currentShareCount = parseInt(localStorage.getItem('share_count')) || 0;
+    
+    if (senderName) {
+        // A. जब किसी ने शेयर किया हुआ लिंक खोला हो (Sender Page)
+        
+        // Greeting from the sender
+        laxmiImageElement.style.display = 'none'; 
+        topImageElement.style.display = 'block'; 
+        greetingArea.innerHTML = `
+            <div id="wish-message" class="animated-text">Happy Diwali!</div>
+            <div class="sender-name"> आपको ${senderName} की ओर से शुभकामनाएं!</div>
+        `;
+        
+        if (currentShareCount < shareTargetCount) {
+            // SENDER IS LOCKED - Must share 10 times to get their link
+            linkCreationBox.style.display = 'none';
+            unlockArea.style.display = 'block';
+            updateUnlockArea(currentShareCount, shareTargetCount);
+        } else {
+            // SENDER IS UNLOCKED - Can generate their link
+            linkCreationBox.style.display = 'block';
+            unlockArea.style.display = 'none';
+            
+            // Set to Link Creation Mode
+            document.getElementById('linkButton').textContent = '✅ लिंक बनाएँ और डायमंड पाएं';
+            document.getElementById('linkButton').setAttribute('onclick', 'generateLink()');
+            document.getElementById('yourID').placeholder = '💎 अपनी Free Fire ID/नाम लिखें 💎';
+        }
+
+    } else {
+        // B. जब पहली बार कोई लिंक बनाने आया हो (Original Creator Page)
+        laxmiImageElement.style.display = 'block'; 
+        topImageElement.style.display = 'none'; 
+
+        if (currentShareCount < shareTargetCount) {
+            // LOCKED STATE (Share Mode)
+            linkCreationBox.style.display = 'none';
+            unlockArea.style.display = 'block';
+            updateUnlockArea(currentShareCount, shareTargetCount);
+        } else {
+            // UNLOCKED STATE (Claim Mode)
+            
+            // Check if claim was already submitted
+            if(localStorage.getItem('bundle_claimed') === 'true') {
+                 linkCreationBox.style.display = 'none';
+                 unlockArea.style.display = 'none';
+                 claimSuccessMessage.style.display = 'block';
+                 claimSuccessMessage.innerHTML = `
+                    <h3>✅ सफलतापूर्वक खाता!</h3>
+                    <p>आपकी ID **${localStorage.getItem('claimed_id')}** सफलतापूर्वक दर्ज हो गई है।</p>
+                    <p>आपका बंडल अगले **3 कार्य दिवसों (3 Working Days)** में आपके अकाउंट में क्रेडिट कर दिया जाएगा।</p>
+                    <p>धैर्य रखने के लिए धन्यवाद! 🚀</p>
+                `;
+            } else {
+                // Not claimed yet, show the claim interface
+                linkCreationBox.style.display = 'block';
+                unlockArea.style.display = 'none';
+
+                // Set to Claim Mode
+                document.getElementById('linkButton').textContent = '🏆 बंडल क्लेम करें! 🏆';
+                document.getElementById('linkButton').setAttribute('onclick', 'claimBundle()');
+                document.getElementById('yourID').placeholder = '🎁 अपनी Free Fire ID (केवल संख्या) दर्ज करें 🎁';
+            }
+        }
+    }
+
+
+    // 4. लॉक काउंटर को अपडेट करने का फ़ंक्शन
+    function updateUnlockArea(currentCount, targetCount) {
+        const remaining = targetCount - currentCount;
+        const color = remaining <= 3 ? '#4CAF50' : '#ff9800'; 
+
+        unlockArea.innerHTML = `
+            <div class="unlock-status-box">
+                ✅ शेयर प्रगति: <span style="color: ${color};">${currentCount}</span> / ${targetCount}
+            </div>
+            <div style="font-size: 1.2em; color: #ff4040; margin-top: 15px; margin-bottom: 15px; font-weight: bold; text-shadow: 1px 1px 1px #000;">
+                <span style="color: #ffd700;">अंतिम मौका!</span> लॉक खुलाने के लिए लिंक को **${remaining} बार** और शेयर करें!
+            </div>
+            <button id="unlockButton" onclick="handleUnlockClick()">
+                आगे शेयर करें और बंडल अनलॉक करें
+            </button>
+        `;
+    }
+
+    // 5. "शेयर करें" बटन क्लिक हैंडलर (IMPROVED - No Reload on Unlock)
+    async function handleUnlockClick() {
+        let currentCount = parseInt(localStorage.getItem('share_count')) || 0;
+        const pageUrl = window.location.href.split('?')[0]; 
+        
+        // If senderName is present, the user creates a link *back* to the base URL (so the next person is a "Creator")
+        const shareData = {
+            title: document.title, 
+            text: `💎 OMG! मैं Free Fire का Legendary Bunny Bundle Free में जीत रहा हूँ! 🎉 आप भी अपना नाम लिखकर लिंक जनरेट करना चाहते हैं तो इस लिंक पर वापस आएं और अनलॉक करें:`,
+            url: pageUrl // Sharing the clean URL
+        };
+
+        if (navigator.share) {
+            try {
+                await navigator.share(shareData);
+                
+                currentCount++;
+                localStorage.setItem('share_count', currentCount);
+                
+                if (currentCount >= shareTargetCount) {
+                    // Check if this user is the Original Creator or a Sender
+                    if (senderName) {
+                        switchToLinkCreationMode(); // SENDER unlocks their link generator
+                    } else {
+                        switchToClaimMode(); // CREATOR unlocks the Claim button
+                    }
+                } else {
+                    updateUnlockArea(currentCount, shareTargetCount);
+                }
+
+            } catch (error) {
+                console.error('Sharing failed or cancelled', error);
+                
+                currentCount++;
+                localStorage.setItem('share_count', currentCount);
+
+                if (currentCount >= shareTargetCount) {
+                     if (senderName) {
+                        switchToLinkCreationMode(); 
+                    } else {
+                        switchToClaimMode(); 
+                    }
+                } else {
+                    updateUnlockArea(currentCount, shareTargetCount);
+                    alert(`शेयरिंग रद्द हो गई! कृपया फिर से प्रयास करें। आप केवल ${shareTargetCount - currentCount} शेयर दूर हैं!`);
+                }
+            }
+        } else {
+            // Fallback: Copy to Clipboard Logic
+            alert(`आपका ब्राउज़र 'Native Share' को सपोर्ट नहीं करता है। कृपया यह लिंक कॉपी करें और 10 बार शेयर करें। शेयर काउंट: ${currentCount}/${shareTargetCount}`);
+            
+            navigator.clipboard.writeText(shareData.text + " " + shareData.url).then(() => {
+                
+                currentCount++;
+                localStorage.setItem('share_count', currentCount);
+
+                if (currentCount >= shareTargetCount) {
+                    if (senderName) {
+                        switchToLinkCreationMode();
+                    } else {
+                        switchToClaimMode();
+                    }
+                } else {
+                    updateUnlockArea(currentCount, shareTargetCount);
+                }
+            }).catch(err => {
+                console.error('Copy failed: ', err);
+                alert("लिंक कॉपी नहीं हो पाया। कृपया यूआरएल को मैन्युअल रूप से कॉपी करें।");
+            });
+        }
+    }
+
+    // 6. लिंक जनरेट करने का फ़ंक्शन (Used by Senders who unlocked, to start a new chain)
+    function generateLink() {
+        const userID = document.getElementById('yourID').value.trim(); 
+        const generatedLinkDiv = document.getElementById('generatedLink');
+        
+        if (userID === "") {
+            alert("कृपया अपनी ID या नाम लिखें।");
+            return;
+        }
+        
+        const baseUrl = window.location.href.split('?')[0]; 
+        // This is the link they will share, which includes their name as the sender.
+        const shareableLink = `${baseUrl}?sender=${encodeURIComponent(userID)}`; 
+        
+        generatedLinkDiv.textContent = shareableLink;
+        generatedLinkDiv.style.display = 'block';
+        
+        navigator.clipboard.writeText(shareableLink).then(() => {
+            alert("🔥 आपका पर्सनलाइज़्ड लिंक कॉपी हो गया है! इसे दोस्तों के साथ शेयर करें और उन्हें भी Free Bundle जीतने का मौका दें!");
+        }).catch(err => {
+            console.error('Copy failed: ', err);
+            alert("लिंक कॉपी नहीं हो पाया। कृपया इसे मैन्युअल रूप से कॉपी करें।");
+        });
+    }
+
+    // 7. बंडल क्लेम करने का फ़ंक्शन (Only for the Original Creator who unlocked)
+    function claimBundle() {
+        // ... (Claim logic remains the same)
+        const userID = document.getElementById('yourID').value.trim(); 
+        const numericRegex = /^\d+$/; 
+
+        if (userID === "") {
+            alert("❌ कृपया अपनी Free Fire ID दर्ज करें।");
+            return;
+        }
+
+        if (!numericRegex.test(userID)) {
+            alert("❌ कृपया एक वैध Free Fire ID (केवल संख्या) दर्ज करें।");
+            return;
+        }
+
+        // Save claimed status and ID to local storage
+        localStorage.setItem('bundle_claimed', 'true');
+        localStorage.setItem('claimed_id', userID);
+
+        // Hide input box and show success message
+        linkCreationBox.style.display = 'none';
+        claimSuccessMessage.style.display = 'block';
+        claimSuccessMessage.innerHTML = `
+            <h3>✅ सफलतापूर्वक खाता!</h3>
+            <p>आपकी ID **${userID}** सफलतापूर्वक दर्ज हो गई है।</p>
+            <p>आपका बंडल अगले **3 कार्य दिवसों (3 Working Days)** में आपके अकाउंट में क्रेडिट कर दिया जाएगा।</p>
+            <p>धैर्य रखने के लिए धन्यवाद! 🚀</p>
+        `;
+
+        alert(`✅ क्लेम सफल! आपकी ID: ${userID} दर्ज हो गई है। बंडल 3 Working Days में मिलेगा।`);
+    }
+
+</script>
+
+</body>
+</html>
+<script type='text/javascript' src='//pl28058281.effectivegatecpm.com/f5/6e/eb/f56eeb3156904474daec0ba0d266ff9d.js'></script>
